@@ -173,6 +173,11 @@ Model.
 and load point deflection
 <br>
 The FEM analysis of the final design resulted in a maximum tensile normal stress of 51.97ksi at the base of the square drive due to localized stress concentrations. There was a maximum deflection of 1.0183 in at the load point at the end of the handle, satisfying the minimum deflection requirement of 1 in.
+<div style="text-align: center;">
+  <img src="{{ '/assets/images/ourdeflection.png' | relative_url }}" alt="Centered Image" style="max-width:100%; height:auto;">
+</div>
+<br>
+
 
 6. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion
 resistance of your design.
