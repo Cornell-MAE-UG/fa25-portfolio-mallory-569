@@ -3,7 +3,7 @@ layout: project
 title: Refridgerator Analysis
 description: Analysis of a refridgeration system
 technologies: [SolidWorks, Machining]
-image: /assets/images/fridge.jpeg
+image: /assets/images/fridge.png
 ---
 
 ## Project Overview
