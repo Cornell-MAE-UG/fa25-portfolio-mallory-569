@@ -190,18 +190,18 @@ According to granta, AISI 4140 steel, oil quenched and tempered at 425deg C is r
 a design that you were going to manufacture and sell?
 <br>
 We would consider the cost of a coating to make it more corrosion resistant. Additionally, we would consider how to add a grip onto the wrench in order to make it easier to use. This could look like machining lines into the handle which would add machining complexity/cost but would not require an extra material that introduces its own environmental considerations. On other hand, it could have a softer molded material that is put around the end of the wrench that would probably be more aesthetic but would involve an extra material.   
-<br>
+
 2. What additional information, knowledge and skills would you need to acquire to fully
 design, cost and manufacture such a torque wrench?
 <br>
 We would need to know what machining processes we have access to and the cost of using those in terms of labor and other tooling costs. Additionally, the cost of the material we need to use would be greater than just the volume of the wrench so we would need to determine what size stock we are originally starting with. We would need to determine if we have the money/access to make molds of some sort of rubber or a plastic for a grip. 
-<br>
+
 3. Beyond Google searching and AI queries, and if your job depended on it, how would
 you go about acquiring the requisite knowledge and skills and where might you find
 needed information?
 <br>
 If this is similar to other projects that my company had worked on, I would read through old information available on that and talk to the responsible engineers from past projects. If this was completely new, I would break the project down into smaller, familiar parts. I would use material databases that we have available and use past knowledge to ask helpful questions. 
-<br>
+
 4. As you consider the above questions, why do you think that lifelong learning is es-
 sential for engineers? How do you envision yourself approaching continuous learning
 throughout your career?
